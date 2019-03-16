@@ -2,7 +2,7 @@
 
 "AddSubFont-to-MKV"(以下以"ASFMKV"代替)是一个开始于2018年年初的项目，前身是基于FFmpeg的"AddSub-to-MKV"(2018年2月停止)
 
-后来因为内嵌字体的需要，我学习了mkvmerge的用法，转而使用命令行更加简单而且更加快捷的mkvmerge
+后来因为内嵌字体的需要，我学习了mkvmerge的用法，转而使用命令行更加简单而且更加快捷的mkvmerge，于是ASFMKV就诞生了
 
 > 开发初衷
 

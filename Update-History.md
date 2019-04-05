@@ -1,4 +1,22 @@
+# EasyUse-JSON更新(EU-JSON)
+> EasyUse-2.01(190404)
+* 新增基于"Replace for Batch V2"的高效率专用模块"Replace BackSlash"用于JSON转义
+
+> EasyUse-2.00(190404)
+* 使用JSON选项文件代替命令行输入，增强了对"&"等符号的兼容性
+* 移除了无用的"DeleteAND"模块
+* 使用"UTF-8 without BOM"文本编码替换原有的"GB18030"
+* 现在会在错误时将JSON选项文件也移动到LOG目录下
+
 # EasyUse更新
+> EasyUse-1.05(190331)
+* 修正发生错误时不写入日志的问题
+* 修正打不开日志目录的问题
+
+> EasyUse-1.04(190330)
+* 修正直接拖入不运行的问题
+* 简化LOG文件夹检查
+
 > EasyUse-1.03 (190315)
 * 可自定义MKVmegre路径，不再需要在%path%下
 

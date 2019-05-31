@@ -1,4 +1,12 @@
 # EasyUse-JSON更新(EU-JSON)
+> EasyUse-2.02(190411/Release-190531)
+* 修正了JSON在错误时未能正确移入LOG目录的问题
+* 修正了开启NUL输出时全部任务报错的问题
+* 现在一次任务中字体仅进行一次JSON转义，提升运行效率
+* 使用"Replace BackSlash"进行视频文件路径的JSON转义，大幅提升效率
+* 修正了未使用文件过滤器时显示正在使用的问题
+* 移除了已无用的字体处理区块，全部精简集成到"FONTNUM"
+
 > EasyUse-2.01(190404)
 * 新增基于"Replace for Batch V2"的高效率专用模块"Replace BackSlash"用于JSON转义
 

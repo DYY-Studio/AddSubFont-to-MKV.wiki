@@ -18,8 +18,8 @@
 * 现已加入ExtList自定义过滤器
 * 可以通过修改ExtList来控制输入的媒体文件类型
 
-# EasyUse-JSON更新(EU-JSON/Release-191024)
-> EasyUse-2.12(190831)
+# EasyUse-JSON更新(EU-JSON)
+> EasyUse-2.12(190831/Release-191024)
 * 全新的路径处理算法，全力避免引号带来的问题
 
 > EasyUse-2.11(190831)

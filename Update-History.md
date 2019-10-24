@@ -1,4 +1,27 @@
-# EasyUse-JSON更新(EU-JSON)
+# ExtLIST更新
+> ExtList-1.02(190831/Release-191024)
+* 全新的路径处理算法，全力避免引号带来的问题
+
+> ExtList-1.01(190831)
+* 运行结束后不再直接退出，可复用
+
+> ExtList-1.00-MG(190831)
+* 新增内部设置管理器(Settings Manager)，路径栏直接输入set即可打开
+
+> ExtList-1.00(190830)]
+* 现已加入ExtList自定义过滤器
+* 可以通过修改ExtList来控制输入的媒体文件类型
+
+# EasyUse-JSON更新(EU-JSON/Release-191024)
+> EasyUse-2.12(190831)
+* 全新的路径处理算法，全力避免引号带来的问题
+
+> EasyUse-2.11(190831)
+* 运行结束后不再直接退出，可复用
+
+> EasyUse-2.10(190831)
+* 添加了从ExtList-v1.00-MG移植的内部设置管理器
+
 > EasyUse-2.02(190411/Release-190531)
 * 修正了JSON在错误时未能正确移入LOG目录的问题
 * 修正了开启NUL输出时全部任务报错的问题

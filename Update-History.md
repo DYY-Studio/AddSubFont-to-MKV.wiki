@@ -35,6 +35,7 @@
 修复以下陈年往事：
 * 完成了searchfilter（文件过滤器）的实装工作
 * 修复了没有字体会导致程序崩溃的问题
+* 变量管理器已支持`searchfilter`和`debug_mode`变量的设定
 
 > ExtList-1.03(210127)
 
